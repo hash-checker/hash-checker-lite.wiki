@@ -2,4 +2,4 @@ This is initial Wiki page for Hash Checker Lite app.
 
 ## Sections
 
-- [How to build](https://github.com/hash-checker/hash-checker/wiki/How-to-build-project)
+- [How to build](https://github.com/hash-checker/hash-checker-lite/wiki/How-to-build-project)
